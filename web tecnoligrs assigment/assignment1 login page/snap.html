@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doucment</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #FFFC00; 
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box {
+            width: 320px;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .login-btn:hover {
+            background: #333;
+        }
+
+        .link {
+            margin-top: 10px;
+            font-size: 13px;
+        }
+
+        .link a {
+            text-decoration: none;
+            color: #000;
+        }
+
+        .signup {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .signup a {
+            text-decoration: none;
+            font-weight: bold;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="login-box">
+        <div class="logo">Snapchat</div>
+
+        <input type="text" placeholder="Username or Email">
+        <input type="password" placeholder="Password">
+
+        <button class="login-btn">Log In</button>
+
+        <div class="link">
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <div class="signup">
+            New to Snapchat? <a href="#">Sign Up</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
